@@ -1,0 +1,1 @@
+Licensed under MIT License. RadiumCrypt comes with absolutely no warranty, express or implied.
