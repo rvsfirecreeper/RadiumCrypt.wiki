@@ -1,1 +1,1 @@
-RadiumCrypt, the key scheduler for PQC.
+RadiumCrypt, the key management system for PQC.
